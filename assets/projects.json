@@ -22,7 +22,7 @@
       "description": "A responsive startup landing page built with Vite + React, featuring dynamic form   handling via EmailJS. Styled using CSS for clarity and performance. Developed to reflect brand identity and ensure smooth user experience across devices.",
       "technologies": ["React", "JavaScript", "CSS", "EmailJS"],
       "github": "https://github.com/ReddyRohith-E/HOPIRE",
-      "liveDemo": "https://hopire.tech/"
+      "liveDemo": "https://hopire-tech.netlify.app/"
     },
     {
       "id": 4,
